@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сайт-визитка | Бузышина Ильи</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Шапка -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">Бузышин Илья</div>
+            <nav class="nav">
+                <a href="#about">Обо мне</a>
+                <a href="#skills">Навыки</a>
+                <a href="#games">Игры</a>
+                <a href="#contacts">Контакты</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Главный блок -->
+    <main class="main">
+        <section class="hero">
+            <div class="container">
+                <h1>Сайт-визитка Бузышина Ильи</h1>
+                <p class="subtitle">Студент ДОНАУИГС | Начинающий веб-разработчик</p>
+            </div>
+        </section>
+
+        <!-- Обо мне -->
+        <section id="about" class="section">
+            <div class="container">
+                <h2 class="section-title">Обо мне</h2>
+                <div class="about-content">
+                    <div class="about-photo">
+                        <img src="photo.jpg" alt="Илья Бузышин" class="photo">
+                    </div>
+                    <div class="about-text">
+                        <h3>Привет! Я Илья</h3>
+                        <p><strong>Возраст:</strong> 18 лет</p>
+                        <p><strong>Город:</strong> Донецк</p>
+                        <p><strong>Образование:</strong></p>
+                        <ul>
+                            <li>ГБОУ "ЛИЦЕЙ № 47 "СТАРТ" ГО. ГОРЛОВКИ"</li>
+                            <li>Сейчас учусь в ДОНАУИГС на 1 курсе (прикладная информатика)</li>
+                        </ul>
+                        <p>Люблю <strong>компьютерные игры</strong>, программирование и изучаю веб-разработку.</p>
+                        <p>Этот сайт я сделал, чтобы попрактироваться в HTML и CSS!</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Навыки -->
+        <section id="skills" class="section">
+            <div class="container">
+                <h2 class="section-title">Мои навыки</h2>
+                <div class="skills">
+                    <div class="skill">
+                        <h3><i class="fas fa-code"></i> HTML/CSS</h3>
+                        <p>Могу верстать простые сайты</p>
+                    </div>
+                    <div class="skill">
+                        <h3><i class="fab fa-python"></i> Python</h3>
+                        <p>Простые программы, боты</p>
+                    </div>
+                </div>
+                <p class="note"><i>Продолжаю изучать новые технологии и улучшать свои навыки</i></p>
+            </div>
+        </section>
+
+        <!-- Игры -->
+        <section id="games" class="section">
+            <div class="container">
+                <h2 class="section-title">Топ моих игр</h2>
+                <p class="section-subtitle">В свободное время люблю поиграть:</p>
+                <div class="games">
+                    <div class="game">
+                        <h3>SEA OF THIEVES</h3>
+                        <p>Пиратское приключение</p>
+                    </div>
+                    <div class="game">
+                        <h3>CS 2</h3>
+                        <p>Тактический шутер</p>
+                    </div>
+                    <div class="game">
+                        <h3>DOTA 2</h3>
+                        <p>MOBA стратегия</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Контакты -->
+        <section id="contacts" class="section">
+            <div class="container">
+                <h2 class="section-title">Мои контакты</h2>
+                <div class="contacts-content">
+                    <div class="contact-info">
+                        <h3>Свяжитесь со мной:</h3>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>buzyshin07@mail.ru</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-telegram"></i>
+                            <span><a href="https://t.me/scscEcscsc12299999" target="_blank">@scscEcscsc12299999</a></span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+7 949 392 6476</span>
+                        </div>
+                    </div>
+                    <div class="contact-form">
+                        <h3>Написать сообщение</h3>
+                        <form>
+                            <input type="text" placeholder="Ваше имя">
+                            <input type="email" placeholder="Ваш email">
+                            <textarea placeholder="Ваше сообщение..." rows="4"></textarea>
+                            <button type="submit">Отправить</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Подвал -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Илья Бузышин. Все права защищены.</p>
+            <div class="social">
+                <a href="https://t.me/scscEcscsc12299999" target="_blank" class="social-icon">
+                    <i class="fab fa-telegram"></i>
+                </a>
+                <a href="mailto:buzyshin07@mail.ru" class="social-icon">
+                    <i class="fas fa-envelope"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
